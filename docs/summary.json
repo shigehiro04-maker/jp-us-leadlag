@@ -1,7 +1,7 @@
 {
  "asof": "2026-12-24",
  "target": "2026-12-25",
- "created": "12/25 07:30",
+ "created": "12/25 08:30",
  "pre_open": true,
  "main": "SCS",
  "main_label": "業種対応 SCS",
@@ -36,7 +36,7 @@
  "mood": {
   "word": "いつも並み",
   "cls": "flat-dir",
-  "pred_bp": -9.154149858362288
+  "pred_bp": -9.154155710786391
  },
  "perf": {
   "SCS": {
